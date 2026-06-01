@@ -1,0 +1,212 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confeiteens</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --preto:#0d0d0d;
+    --preto2:#1a1a1a;
+    --dourado:#d4af37;
+    --dourado-claro:#f5e6a8;
+    --branco:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:var(--preto);
+    color:var(--branco);
+}
+
+header{
+    background:linear-gradient(135deg,var(--preto2),var(--preto));
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:2px solid var(--dourado);
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    color:var(--dourado);
+    font-size:2rem;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:600;
+}
+
+.hero{
+    padding:80px 10%;
+    text-align:center;
+    background:radial-gradient(circle, #1a1a1a, #000);
+}
+
+.hero h1{
+    font-size:3rem;
+    color:var(--dourado);
+}
+
+.hero p{
+    margin-top:10px;
+    color:#ccc;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.titulo{
+    text-align:center;
+    font-size:2rem;
+    color:var(--dourado);
+    margin-bottom:40px;
+}
+
+.card{
+    background:var(--preto2);
+    border:1px solid var(--dourado);
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:scale(1.02);
+}
+
+.card h3{
+    color:var(--dourado);
+    margin-bottom:10px;
+}
+
+.item{
+    display:flex;
+    justify-content:space-between;
+    border-bottom:1px dashed #333;
+    padding:6px 0;
+    color:#ddd;
+}
+
+.total{
+    margin-top:10px;
+    font-weight:700;
+    color:var(--dourado);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid var(--dourado);
+    color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Confeiteens</div>
+    <nav>
+        <a href="#brownie">Brownie</a>
+        <a href="#pao">Pão de Mel</a>
+        <a href="#bolo">Bolo no Pote</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Confeiteens</h1>
+    <p>Doces artesanais com sabor e elegância</p>
+</div>
+
+<section id="brownie">
+    <h2 class="titulo">Brownie</h2>
+
+    <div class="card">
+        <h3>Ingredientes</h3>
+
+        <div class="item"><span>Chocolate meio amargo 50g</span><span>R$1,40</span></div>
+        <div class="item"><span>Manteiga 15g</span><span>R$0,45</span></div>
+        <div class="item"><span>Açúcar 20g</span><span>R$0,10</span></div>
+        <div class="item"><span>Ovo 1/4 un</span><span>R$0,20</span></div>
+        <div class="item"><span>Farinha de trigo 10g</span><span>R$0,05</span></div>
+
+        <h3 style="margin-top:15px;">Recheio</h3>
+        <div class="item"><span>Leite condensado 25g</span><span>R$0,35</span></div>
+        <div class="item"><span>Creme de leite 10g</span><span>R$0,15</span></div>
+        <div class="item"><span>Chocolate em pó 5g</span><span>R$0,10</span></div>
+
+        <div class="total">Custo total: R$5,00</div>
+    </div>
+</section>
+
+<section id="pao">
+    <h2 class="titulo">Pão de Mel 90g</h2>
+
+    <div class="card">
+        <h3>Ingredientes da Massa</h3>
+
+        <div class="item"><span>Farinha de trigo 25g</span><span>R$0,13</span></div>
+        <div class="item"><span>Açúcar mascavo 15g</span><span>R$0,20</span></div>
+        <div class="item"><span>Mel 10g</span><span>R$0,25</span></div>
+        <div class="item"><span>Leite 15ml</span><span>R$0,08</span></div>
+        <div class="item"><span>Ovo 1/5 un</span><span>R$0,16</span></div>
+        <div class="item"><span>Especiarias</span><span>R$0,05</span></div>
+
+        <h3 style="margin-top:15px;">Recheio e Cobertura</h3>
+        <div class="item"><span>Doce de leite 30g</span><span>R$0,48</span></div>
+        <div class="item"><span>Chocolate fracionado 35g</span><span>R$1,15</span></div>
+
+        <div class="total">Custo total: R$4,80</div>
+    </div>
+</section>
+
+<section id="bolo">
+    <h2 class="titulo">Bolo no Pote 250ml</h2>
+
+    <div class="card">
+        <h3>Massa</h3>
+
+        <div class="item"><span>Farinha de trigo 30g</span><span>R$0,15</span></div>
+        <div class="item"><span>Açúcar 25g</span><span>R$0,13</span></div>
+        <div class="item"><span>Ovo 1/3 un</span><span>R$0,27</span></div>
+        <div class="item"><span>Leite 20ml</span><span>R$0,10</span></div>
+        <div class="item"><span>Óleo 10ml</span><span>R$0,10</span></div>
+
+        <h3 style="margin-top:15px;">Recheio</h3>
+        <div class="item"><span>Leite Ninho 15g</span><span>R$0,60</span></div>
+        <div class="item"><span>Leite condensado 30g</span><span>R$0,42</span></div>
+        <div class="item"><span>Creme de leite 20g</span><span>R$0,30</span></div>
+        <div class="item"><span>Nutella 20g</span><span>R$0,90</span></div>
+
+        <h3 style="margin-top:15px;">Finalização</h3>
+        <div class="item"><span>Pote + tampa + colher</span><span>R$1,10</span></div>
+
+        <div class="total">Custo total: R$6,00</div>
+    </div>
+</section>
+
+<footer>
+    Confeiteens © 2026
+</footer>
+
+</body>
+</html>
